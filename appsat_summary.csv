@@ -1,0 +1,6 @@
+log,width,num_error_checks,max_random_error,last_random_error,total_reinforced,max_reinforced_single_check,post_verify_rounds,post_verify_avg_err,post_verify_max_err,approx_converged,not_exact_equivalent,exact_equivalent,sampled_key_err_5000,queries,iteration
+run_ant16_postverify.log,16,10,6e-06,0.0,1,1,3,2.08333e-07,6.25e-07,True,True,False,0.0,50050,50
+run_ant24_postverify.log,24,10,0.0,0.0,0,0,3,0.0,0.0,True,True,False,0.0,50050,50
+run_ant32_postverify.log,32,10,0.0,0.0,0,0,3,0.0,0.0,True,True,False,0.0,50050,50
+run_ant48_postverify.log,48,10,0.0,0.0,0,0,3,0.0,0.0,True,True,False,0.0,50050,50
+run_ant64_postverify.log,64,10,0.0,0.0,0,0,3,0.0,0.0,True,True,False,0.0,50050,50

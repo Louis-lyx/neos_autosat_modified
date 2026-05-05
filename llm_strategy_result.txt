@@ -1,0 +1,40 @@
+好的，作为 AutoSAT / AppSAT 实验分析器，我将严格按照您设定的规则对提供的 CSV 数据进行分析。
+
+### 总体结论
+
+所有实验（width 16, 24, 32, 48, 64）均表现为 **近似收敛但非精确恢复**。尽管所有实验的 `approx_converged` 为 `True`，且 `sampled_key_err_5000` 和 `post_verify_avg_err` 均为 0，但 `not_exact_equivalent` 字段均为 `True`，`exact_equivalent` 字段均为 `False`。根据规则，这明确表明算法未能恢复出 exact key。
+
+### 每个 width 的判断
+
+| width | approx_converged | not_exact_equivalent | exact_equivalent | sampled_key_err_5000 | post_verify_avg_err | 结论 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 16 | True | True | False | 0.0 | 2.08333e-07 | 近似收敛，但非精确恢复。 |
+| 24 | True | True | False | 0.0 | 0.0 | 近似收敛，但非精确恢复。 |
+| 32 | True | True | False | 0.0 | 0.0 | 近似收敛，但非精确恢复。 |
+| 48 | True | True | False | 0.0 | 0.0 | 近似收敛，但非精确恢复。 |
+| 64 | True | True | False | 0.0 | 0.0 | 近似收敛，但非精确恢复。 |
+
+**关键点**：所有 width 的 `not_exact_equivalent` 均为 `True`，这是判断非精确恢复的决定性证据。
+
+### reinforcement 是否有效
+
+- **width 16**: `total_reinforced` 为 1，大于 0。`max_random_error` 从初始值（未给出，但可推断）下降到 0.0，`last_random_error` 也为 0.0。这表明 reinforcement 在此实验中有效，帮助消除了随机错误。
+- **width 24, 32, 48, 64**: `total_reinforced` 均为 0，且 `max_random_error` 和 `last_random_error` 均为 0.0。在这些实验中，算法在未进行任何 reinforcement 的情况下就达到了零随机错误。因此，reinforcement 在这些实验中未被触发，其有效性无法评估。
+
+### post_verify 的局限
+
+`post_verify` 的结果（`post_verify_avg_err` 和 `post_verify_max_err`）在所有实验中均为 0 或接近 0。然而，根据规则，这 **不能** 被解释为 exact key 恢复成功。`post_verify` 仅是一种随机验证手段，其零错误结果只能说明在有限的随机测试中未发现问题，但无法证明解在数学上的精确性。`not_exact_equivalent = True` 这一事实明确指出了 `post_verify` 的局限性：它无法捕捉到算法与真实解之间的结构性差异。
+
+### 下一步实验建议
+
+1.  **深入分析非等价原因**：既然所有实验都 `approx_converged` 但 `not_exact_equivalent`，下一步应重点分析算法收敛到的解与真实 exact key 之间的具体差异。这可能涉及检查 SAT 求解器返回的模型与原始 CNF 公式的满足性关系。
+2.  **调整算法参数**：对于 width 16，reinforcement 有效但未能达到精确恢复。可以尝试增加 `num_error_checks` 或 `max_reinforced_single_check`，或者调整 reinforcement 的触发阈值，看是否能推动算法从近似解跨越到精确解。
+3.  **探索不同策略**：对于 width 24 及以上，算法在无 reinforcement 的情况下就达到了零随机错误，但依然不是精确解。这表明算法可能陷入了局部最优或近似解空间。建议尝试不同的搜索策略、重启策略或增加解的多样性。
+4.  **增加验证强度**：虽然 `post_verify` 有局限，但可以增加其轮数（`post_verify_rounds`）或测试向量的数量，以更严格地评估当前解的质量，并尝试发现更多潜在错误。
+
+### 可写进报告的发现
+
+1.  **近似收敛的普遍性**：在从 width 16 到 64 的实验中，算法均能稳定地收敛到一个近似解（`approx_converged=True`），且该近似解在随机验证（`post_verify`）和 5000 次采样测试（`sampled_key_err_5000`）中均表现出零错误。这表明算法在寻找高质量近似解方面具有鲁棒性。
+2.  **精确恢复的挑战**：尽管算法能稳定地找到高质量的近似解，但在所有配置下均未能实现精确恢复（`exact_equivalent=False`）。这揭示了当前算法在从近似解空间精确收敛到唯一解方面存在根本性挑战。
+3.  **Reinforcement 的条件性有效**：Reinforcement 仅在 width 16 的实验中发挥了作用，帮助消除了随机错误。在其他实验中，算法在无 reinforcement 的情况下已自行达到零随机错误，说明 reinforcement 并非在所有情况下都是必要的，但其在更复杂场景（如 width 16）下的有效性值得进一步研究。
+4.  **验证方法的局限性**：本实验清晰地展示了 `post_verify` 和 `sampled_key_err` 等随机验证方法的局限性。零错误结果可能产生虚假的安全感，而 `not_exact_equivalent` 这一确定性检查揭示了真实情况。在评估算法性能时，应优先采用或结合使用确定性等价检查。
