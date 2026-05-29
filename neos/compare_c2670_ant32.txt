@@ -1,0 +1,8 @@
+run_c2670_ant32_baseline.log:approx-converged!
+run_c2670_ant32_baseline.log:queries=5050  iteration=50  approx-key=1100111111110000100100111010000110001111110100001010101110100000
+run_c2670_ant32_baseline.log:iteration=50
+run_c2670_ant32_baseline.log:time: 79.8343
+run_c2670_ant32_llm_skip.log:approx-converged!
+run_c2670_ant32_llm_skip.log:queries=5050  iteration=50  approx-key=1100111111110000100100111010000110001111110100001010101110100000
+run_c2670_ant32_llm_skip.log:iteration=50
+run_c2670_ant32_llm_skip.log:time: 79.337

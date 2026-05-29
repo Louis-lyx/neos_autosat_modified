@@ -1,0 +1,5 @@
+solver minisat
+llm_mode off
+early_stop on
+random_reinforcement keep
+reason small_baseline_fast

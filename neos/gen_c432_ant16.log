@@ -1,0 +1,39 @@
+width: 16
+num trees: 1
+picked root G319gat
+picked tree input set {G89gat, G17gat, G50gat, G1gat, G63gat, G30gat, G86gat, G76gat, G37gat, G24gat, G69gat, G102gat, G82gat, G43gat, G99gat, G60gat}key: keyinput0 -> keyinput0
+key: keyinput1 -> keyinput1
+key: keyinput2 -> keyinput2
+key: keyinput3 -> keyinput3
+key: keyinput4 -> keyinput4
+key: keyinput5 -> keyinput5
+key: keyinput6 -> keyinput6
+key: keyinput7 -> keyinput7
+key: keyinput8 -> keyinput8
+key: keyinput9 -> keyinput9
+key: keyinput10 -> keyinput10
+key: keyinput11 -> keyinput11
+key: keyinput12 -> keyinput12
+key: keyinput13 -> keyinput13
+key: keyinput14 -> keyinput14
+key: keyinput15 -> keyinput15
+key: keyinput0b -> keyinput16
+key: keyinput1b -> keyinput17
+key: keyinput2b -> keyinput18
+key: keyinput3b -> keyinput19
+key: keyinput4b -> keyinput20
+key: keyinput5b -> keyinput21
+key: keyinput6b -> keyinput22
+key: keyinput7b -> keyinput23
+key: keyinput8b -> keyinput24
+key: keyinput9b -> keyinput25
+key: keyinput10b -> keyinput26
+key: keyinput11b -> keyinput27
+key: keyinput12b -> keyinput28
+key: keyinput13b -> keyinput29
+key: keyinput14b -> keyinput30
+key: keyinput15b -> keyinput31
+encryption complete for ./bench/comb/c432.bench
+number of inserted key-bits: 32
+[1;31moverhead: 41%
+[0m

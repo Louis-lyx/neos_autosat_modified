@@ -1,0 +1,5 @@
+eq keyinput0 keyinput16 1.00
+eq keyinput1 keyinput17 1.00
+eq keyinput2 keyinput18 1.00
+eq keyinput3 keyinput19 1.00
+eq keyinput4 keyinput20 1.00

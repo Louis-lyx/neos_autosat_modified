@@ -1,0 +1,273 @@
+#!/usr/bin/env python3
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+try:
+    from openai import OpenAI
+except Exception:
+    OpenAI = None
+
+FIXED_RE = re.compile(r"^fixed\s+(keyinput\d+)\s+([01])\s+([0-9.]+)\s*$")
+PAIR_RE = re.compile(r"^(eq|neq)\s+(keyinput\d+)\s+(keyinput\d+)\s+([0-9.]+)\s*$")
+
+
+def load_jsonl(path):
+    rows = []
+    if not Path(path).exists():
+        return rows
+    for raw in Path(path).read_text(encoding="utf-8", errors="ignore").splitlines():
+        raw = raw.strip()
+        if not raw:
+            continue
+        try:
+            rows.append(json.loads(raw))
+        except json.JSONDecodeError:
+            pass
+    return rows
+
+
+def load_keymap(path):
+    try:
+        data = json.loads(Path(path).read_text(encoding="utf-8"))
+        return data.get("key_names", [])
+    except Exception:
+        return []
+
+
+def load_latest_feedback(path):
+    p = Path(path)
+    if not p.exists():
+        return "{}"
+    last = ""
+    for raw in p.read_text(encoding="utf-8", errors="ignore").splitlines():
+        if raw.strip():
+            last = raw.strip()
+    if not last:
+        return "{}"
+    try:
+        return json.dumps(json.loads(last), indent=2, ensure_ascii=False)
+    except Exception:
+        return last
+
+
+def summarize_recent(rows, key_names, window):
+    rows = rows[-window:]
+    n = len(rows)
+    if n == 0 or not key_names:
+        return {"window_size": n, "bit_stats": [], "pair_stats_top": []}
+
+    width = min(len(key_names), len(rows[0].get("k1", "")), len(rows[0].get("k2", "")))
+    bit_stats = []
+    for i in range(width):
+        vals = []
+        for r in rows:
+            for field in ("k1", "k2"):
+                s = r.get(field, "")
+                if i < len(s) and s[i] in "01":
+                    vals.append(int(s[i]))
+        if not vals:
+            continue
+        p1 = sum(vals) / len(vals)
+        bit_stats.append({"key": key_names[i], "p1": p1, "p0": 1.0 - p1, "samples": len(vals)})
+
+    pair_stats = []
+    max_width = min(width, 80)
+    for i in range(max_width):
+        for j in range(i + 1, max_width):
+            eq = neq = total = 0
+            for r in rows:
+                for field in ("k1", "k2"):
+                    s = r.get(field, "")
+                    if j < len(s) and s[i] in "01" and s[j] in "01":
+                        total += 1
+                        if s[i] == s[j]:
+                            eq += 1
+                        else:
+                            neq += 1
+            if total == 0:
+                continue
+            eq_s = eq / total
+            neq_s = neq / total
+            if max(eq_s, neq_s) >= 0.90:
+                pair_stats.append({"a": key_names[i], "b": key_names[j], "eq_support": eq_s, "neq_support": neq_s, "samples": total})
+    pair_stats.sort(key=lambda x: max(x["eq_support"], x["neq_support"]), reverse=True)
+    return {"window_size": n, "bit_stats": bit_stats, "pair_stats_top": pair_stats[:50]}
+
+
+def sanitize_lines(text, valid_keys):
+    out, seen = [], set()
+    valid = set(valid_keys)
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        mf = FIXED_RE.match(line)
+        mp = PAIR_RE.match(line)
+        if mf:
+            key, bit, conf = mf.groups()
+            if key not in valid:
+                continue
+            conf = float(conf)
+            if not (0 <= conf <= 1):
+                continue
+            norm = f"fixed {key} {bit} {conf:.2f}"
+        elif mp:
+            kind, a, b, conf = mp.groups()
+            if a == b or a not in valid or b not in valid:
+                continue
+            conf = float(conf)
+            if not (0 <= conf <= 1):
+                continue
+            norm = f"{kind} {a} {b} {conf:.2f}"
+        else:
+            continue
+        if norm not in seen:
+            out.append(norm)
+            seen.add(norm)
+        if len(out) >= 5:
+            break
+    return out
+
+
+def build_bench_summary(bench, out_path):
+    if not bench or not Path(bench).exists():
+        return {}
+    cmd = [sys.executable, "bench_structure_summary.py", bench, "--out", out_path]
+    try:
+        subprocess.run(cmd, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        return json.loads(Path(out_path).read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"[warn] bench summary failed: {exc}", file=sys.stderr)
+        return {}
+
+
+def fallback_proposals(summary, bench_summary, valid_keys):
+    out, seen = [], set()
+    valid = set(valid_keys)
+
+    for pair in bench_summary.get("repeated_lock_pairs", []):
+        sugg = pair.get("suggested_constraint", "")
+        lines = sanitize_lines(sugg, valid)
+        for line in lines:
+            if line not in seen:
+                out.append(line)
+                seen.add(line)
+            if len(out) >= 5:
+                return out
+
+    for b in summary.get("bit_stats", []):
+        if b["key"] not in valid:
+            continue
+        if b["p1"] >= 0.98:
+            x = f"fixed {b['key']} 1 0.98"
+        elif b["p0"] >= 0.98:
+            x = f"fixed {b['key']} 0 0.98"
+        else:
+            continue
+        if x not in seen:
+            out.append(x)
+            seen.add(x)
+        if len(out) >= 5:
+            return out
+
+    for p in summary.get("pair_stats_top", []):
+        if p["a"] not in valid or p["b"] not in valid:
+            continue
+        if p["eq_support"] >= 0.95:
+            x = f"eq {p['a']} {p['b']} {p['eq_support']:.2f}"
+        elif p["neq_support"] >= 0.95:
+            x = f"neq {p['a']} {p['b']} {p['neq_support']:.2f}"
+        else:
+            continue
+        if x not in seen:
+            out.append(x)
+            seen.add(x)
+        if len(out) >= 5:
+            return out
+    return out
+
+
+def build_prompt(summary, bench_summary, feedback):
+    compact_bench = {
+        "num_key_inputs": bench_summary.get("num_key_inputs", 0),
+        "num_key_lock_sites": bench_summary.get("num_key_lock_sites", 0),
+        "offset_pattern": bench_summary.get("offset_pattern"),
+        "top_repeated_lock_pairs": bench_summary.get("repeated_lock_pairs", [])[:20],
+    }
+    return f"""
+You are a hardware logic-locking constraint proposer.
+Given recent AppSAT key models and encrypted bench structure, propose at most 5 candidate constraints.
+Allowed output only:
+fixed <keyinputN> <0|1> <confidence>
+eq <keyinputA> <keyinputB> <confidence>
+neq <keyinputA> <keyinputB> <confidence>
+No explanations. One constraint per line.
+Prefer constraints supported by both dynamic statistics and structure.
+Recent AppSAT summary:
+{json.dumps(summary, indent=2)}
+Bench structure summary:
+{json.dumps(compact_bench, indent=2)}
+Previous validator feedback:
+{feedback}
+""".strip()
+
+
+def call_llm(prompt):
+    if os.getenv("NEOS_USE_LLM", "0") != "1":
+        return ""
+    if OpenAI is None:
+        return ""
+    api_key = os.getenv("OPENAI_API_KEY", "").strip()
+    if not api_key:
+        return ""
+    base_url = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1").strip()
+    model = os.getenv("OPENAI_MODEL", "gpt-4o-mini").strip()
+    try:
+        client = OpenAI(api_key=api_key, base_url=base_url)
+        resp = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0,
+            max_tokens=200,
+        )
+        return resp.choices[0].message.content or ""
+    except Exception as exc:
+        print(f"[warn] llm call failed: {exc}", file=sys.stderr)
+        return ""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--log", required=True)
+    ap.add_argument("--keymap", required=True)
+    ap.add_argument("--feedback", default="")
+    ap.add_argument("--bench", required=True)
+    ap.add_argument("--bench_summary_out", default="bench_structure_summary.json")
+    ap.add_argument("--window", type=int, default=50)
+    ap.add_argument("--out", required=True)
+    args = ap.parse_args()
+
+    rows = load_jsonl(args.log)
+    key_names = load_keymap(args.keymap)
+    summary = summarize_recent(rows, key_names, args.window)
+    bench_summary = build_bench_summary(args.bench, args.bench_summary_out)
+    feedback = load_latest_feedback(args.feedback)
+
+    proposals = []
+    llm_text = call_llm(build_prompt(summary, bench_summary, feedback))
+    if llm_text:
+        proposals = sanitize_lines(llm_text, key_names)
+    if not proposals and os.getenv("NEOS_ALLOW_FALLBACK", "0") == "1":
+        proposals = fallback_proposals(summary, bench_summary, key_names)
+
+    Path(args.out).write_text("\n".join(proposals) + ("\n" if proposals else ""), encoding="utf-8")
+    print(f"[proposal] wrote {len(proposals)} constraint(s) to {args.out}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

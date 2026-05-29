@@ -1,0 +1,8 @@
+run_c2670_ant48_baseline.log:approx-converged!
+run_c2670_ant48_baseline.log:queries=5050  iteration=50  approx-key=011100000010010010110100001111100110110000110000011100000010010010110100001111100110110000100000
+run_c2670_ant48_baseline.log:iteration=50
+run_c2670_ant48_baseline.log:time: 85.811
+run_c2670_ant48_llm_skip.log:approx-converged!
+run_c2670_ant48_llm_skip.log:queries=5050  iteration=50  approx-key=011100000010010010110100001111100110110000110000011100000010010010110100001111100110110000100000
+run_c2670_ant48_llm_skip.log:iteration=50
+run_c2670_ant48_llm_skip.log:time: 86.0725

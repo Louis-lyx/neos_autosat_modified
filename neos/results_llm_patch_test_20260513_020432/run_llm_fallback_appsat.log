@@ -1,0 +1,379 @@
+called combinatonal attack... with arg app
+./bench/comb/c432.bench ./bench/testing/generated/c432_ant16.bench 5000 500 5 0 10
+
+appsat params: 
+num dip queries before error calc: 5
+num random queries during error calc:500
+error threshold: 0
+minimum settlement steps: 10
+[llm] enabled. warmup=50 period=20 max_apply_each=1
+iteration:    1; variables: 559 clauses: 1518 assignments: 1  propagations: 1
+iteration:    2; variables: 1027 clauses: 1947 assignments: 299  propagations: 10769
+iteration:    3; variables: 1495 clauses: 2377 assignments: 597  propagations: 11887
+iteration:    4; variables: 1963 clauses: 2803 assignments: 897  propagations: 13217
+iteration:    5; variables: 2431 clauses: 3295 assignments: 1175  propagations: 19478
+cur_t: 0.0454962; error:   0.000000; low_hd_count: 0; iteration:    6; variables: 2899 clauses: 3787 assignments: 1453  propagations: 24390
+iteration:    7; variables: 3367 clauses: 4279 assignments: 1731  propagations: 26114
+iteration:    8; variables: 3835 clauses: 4671 assignments: 2041  propagations: 42183
+iteration:    9; variables: 4303 clauses: 5065 assignments: 2351  propagations: 44564
+iteration:   10; variables: 4771 clauses: 5457 assignments: 2661  propagations: 47138
+cur_t:  0.089614; error:   0.000000; low_hd_count: 1; iteration:   11; variables: 5239 clauses: 5857 assignments: 2971  propagations: 52769
+iteration:   12; variables: 5707 clauses: 6243 assignments: 3285  propagations: 58185
+iteration:   13; variables: 6175 clauses: 6631 assignments: 3599  propagations: 61338
+iteration:   14; variables: 6643 clauses: 7015 assignments: 3915  propagations: 66653
+iteration:   15; variables: 7111 clauses: 7391 assignments: 4235  propagations: 70160
+cur_t:  0.127742; error:   0.000000; low_hd_count: 2; iteration:   16; variables: 7579 clauses: 7773 assignments: 4553  propagations: 78136
+iteration:   17; variables: 8047 clauses: 8155 assignments: 4871  propagations: 81480
+iteration:   18; variables: 8515 clauses: 8579 assignments: 5173  propagations: 94409
+iteration:   19; variables: 8983 clauses: 9003 assignments: 5475  propagations: 98653
+iteration:   20; variables: 9451 clauses: 9451 assignments: 5765  propagations: 104651
+cur_t:  0.178202; error:   0.000000; low_hd_count: 3; iteration:   21; variables: 9919 clauses: 9839 assignments: 6077  propagations: 114890
+iteration:   22; variables: 10387 clauses: 10227 assignments: 6389  propagations: 119044
+iteration:   23; variables: 10855 clauses: 10611 assignments: 6705  propagations: 129220
+iteration:   24; variables: 11323 clauses: 10997 assignments: 7021  propagations: 134483
+iteration:   25; variables: 11791 clauses: 11383 assignments: 7337  propagations: 139880
+cur_t:  0.230123; error:   0.000000; low_hd_count: 4; iteration:   26; variables: 12259 clauses: 11769 assignments: 7652  propagations: 158744
+iteration:   27; variables: 12727 clauses: 12155 assignments: 7966  propagations: 163665
+iteration:   28; variables: 13195 clauses: 12541 assignments: 8280  propagations: 169668
+iteration:   29; variables: 13663 clauses: 12921 assignments: 8598  propagations: 178824
+iteration:   30; variables: 14131 clauses: 13301 assignments: 8916  propagations: 185118
+cur_t:  0.275054; error:   0.000000; low_hd_count: 5; iteration:   31; variables: 14599 clauses: 13715 assignments: 9222  propagations: 201811
+iteration:   32; variables: 15067 clauses: 14129 assignments: 9528  propagations: 207494
+iteration:   33; variables: 15535 clauses: 14515 assignments: 9842  propagations: 219170
+iteration:   34; variables: 16003 clauses: 14901 assignments: 10156  propagations: 226276
+iteration:   35; variables: 16471 clauses: 15347 assignments: 10444  propagations: 236836
+cur_t:  0.323509; error:   0.000000; low_hd_count: 6; iteration:   36; variables: 16939 clauses: 15795 assignments: 10732  propagations: 250946
+iteration:   37; variables: 17407 clauses: 16203 assignments: 11036  propagations: 257529
+iteration:   38; variables: 17875 clauses: 16611 assignments: 11340  propagations: 265359
+iteration:   39; variables: 18343 clauses: 17041 assignments: 11634  propagations:[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+ 283508
+iteration:   40; variables: 18811 clauses: 17437 assignments: 11944  propagations: 298980
+cur_t:  0.385852; error:   0.000000; low_hd_count: 7; iteration:   41; variables: 19279 clauses: 17833 assignments: 12254  propagations: 315788
+iteration:   42; variables: 19747 clauses: 18231 assignments: 12564  propagations: 323123
+iteration:   43; variables: 20215 clauses: 18629 assignments: 12874  propagations: 331938
+iteration:   44; variables: 20683 clauses: 19041 assignments: 13180  propagations: 355243
+iteration:   45; variables: 21151 clauses: 19453 assignments: 13486  propagations: 364423
+cur_t:  0.444925; error:   0.000000; low_hd_count: 8; iteration:   46; variables: 21619 clauses: 19855 assignments: 13798  propagations: 399124
+iteration:   47; variables: 22087 clauses: 20269 assignments: 14102  propagations: 407249
+iteration:   48; variables: 22555 clauses: 20683 assignments: 14406  propagations: 416995
+iteration:   49; variables: 23023 clauses: 21093 assignments: 14712  propagations: 427070
+iteration:   50; variables: 23491 clauses: 21503 assignments: 15018  propagations: 437364
+cur_t:  0.507366; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=0
+[post_verify] round 1 err=0
+[post_verify] round 2 err=5.71429e-06
+[post_verify] avg_err=1.90476e-06 max_err=5.71429e-06
+[post_verify] REJECT approx-key, continue attack
+iteration:   51; variables: 23959 clauses: 21921 assignments: 15320  propagations: 470538
+iteration:   52; variables: 24427 clauses: 22341 assignments: 15622  propagations: 479479
+iteration:   53; variables: 24895 clauses: 22761 assignments: 15924  propagations: 490341
+iteration:   54; variables: 25363 clauses: 23135 assignments: 16242  propagations: 517926
+iteration:   55; variables: 25831 clauses: 23513 assignments: 16558  propagations: 529074
+cur_t:   9.84232; error:   0.000000; low_hd_count: 0; iteration:   56; variables: 26299 clauses: 23911 assignments: 16866  propagations: 558774
+iteration:   57; variables: 26767 clauses: 24309 assignments: 17174  propagations: 568515
+iteration:   58; variables: 27235 clauses: 24709 assignments: 17482  propagations: 580189
+iteration:   59; variables: 27703 clauses: 25087 assignments: 17798  propagations: 610735
+iteration:   60; variables: 28171 clauses: 25467 assignments: 18114  propagations: 622790
+[llm] iteration 60 accepted=1 rejected=4
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   12.8135; error:   0.000000; low_hd_count: 1; iteration:   61; variables: 28639 clauses: 25853 assignments: 18430  propagations: 647101
+iteration:   62; variables: 29107 clauses: 26235 assignments: 18746  propagations: 657626
+iteration:   63; variables: 29575 clauses: 26615 assignments: 19064  propagations: 695780
+iteration:   64; variables: 30043 clauses: 26995 assignments: 19382  propagations: 708844
+iteration:   65; variables: 30511 clauses: 27373 assignments: 19700  propagations: 721874
+cur_t:    12.878; error:   0.000000; low_hd_count: 2; iteration:   66; variables: 30979 clauses: 27747 assignments: 20020  propagations: 772220
+iteration:   67; variables: 31447 clauses: 28123 assignments: 20340  propagations: 783499
+iteration:   68; variables: 31915 clauses: 28495 assignments: 20662  propagations: 797243
+iteration:   69; variables: 32383 clauses: 28867 assignments: 20984  propagations: 811003
+iteration:   70; variables: 32851 clauses: 29245 assignments: 21304  propagations: 848436
+cur_t:   12.9413; error:   0.000000; low_hd_count: 3; iteration:   71; variables: 33319 clauses: 29623 assignments: 21624  propagations: 876072
+iteration:   72; variables: 33787 clauses: 30005 assignments: 21942  propagations: 888085
+iteration:   73; variables: 34255 clauses: 30387 assignments: 22260  propagations: 909550
+iteration:   74; variables: 34723 clauses: 30777 assignments: 22574  propagations: 928222
+iteration:   75; variables: 35191 clauses: 31157 assignments: 22892  propagations: 966877
+cur_t:    12.997; error:   0.000000; low_hd_count: 4; iteration:   76; variables: 35659 clauses: 31537 assignments: 23210  propagations: 996415
+iteration:   77; variables: 36127 clauses: 31917 assignments: 23528  propagations: 1009182
+iteration:   78; variables: 36595 clauses: 32297 assignments: 23846  propagations: 1024321
+iteration:   79; variables: 37063 clauses: 32677 assignments: 24164  propagations: 1037388
+iteration:   80; variables: 37531 clauses: 33065 assignments: 24478  propagations: 1057428
+[llm] iteration 80 accepted=1 rejected=4
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   14.9336; error:   0.000000; low_hd_count: 5; iteration:   81; variables: 37999 clauses: 33459 assignments: 24792  propagations: 1114510
+iteration:   82; variables: 38467 clauses: 33841 assignments: 25108  propagations: 1128033
+iteration:   83; variables: 38935 clauses: 34223 assignments: 25424  propagations: 1144148
+iteration:   84; variables: 39403 clauses: 34605 assignments: 25740  propagations: 1160188
+iteration:   85; variables: 39871 clauses: 34987 assignments: 26056  propagations: 1174167
+cur_t:   15.0012; error:   0.000000; low_hd_count: 6; iteration:   86; variables: 40339 clauses: 35367 assignments: 26372  propagations: 1222377
+iteration:   87; variables: 40807 clauses: 35747 assignments: 26688  propagations: 1236660
+iteration:   88; variables: 41275 clauses: 36135 assignments: 27000  propagations: 1278778
+iteration:   89; variables: 41743 clauses: 36525 assignments: 27312  propagations: 1295722
+iteration:   90; variables: 42211 clauses: 36913 assignments: 27624  propagations: 1313667
+cur_t:   15.0841; error:   0.000000; low_hd_count: 7; iteration:   91; variables: 42679 clauses: 37311 assignments: 27934  propagations: 1372037
+iteration:   92; variables: 43147 clauses: 37689 assignments: 28254  propagations: 1399063
+iteration:   93; variables: 43615 clauses: 38069 assignments: 28572  propagations: 1416981
+iteration:   94; variables: 44083 clauses: 38449 assignments: 28890  propagations: 1435236
+iteration:   95; variables: 44551 clauses: 38829 assignments: 29208  propagations: 1450747
+cur_t:   15.1488; error:   0.000000; low_hd_count: 8; iteration:   96; variables: 45019 clauses: 39209 assignments: 29526  propagations: 1488824
+iteration:   97; variables: 45487 clauses: 39629 assignments: 29832  propagations: 1524277
+iteration:   98; variables: 45955 clauses: 40067 assignments: 30134  propagations: 1542871
+iteration:   99; variables: 46423 clauses: 40505 assignments: 30436  propagations: 1561944
+iteration:  100; variables: 46891 clauses: 40933 assignments: 30740  propagations: 1578235
+[llm] iteration 100 accepted=1 rejected=4
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:    17.163; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=0
+[post_verify] round 1 err=8.57143e-06
+[post_verify] round 2 err=0
+[post_verify] avg_err=2.85714e-06 max_err=8.57143e-06
+[post_verify] REJECT approx-key, continue attack
+iteration:  101; variables: 47359 clauses: 41365 assignments: 31044  propagations: 1626860
+iteration:  102; variables: 47827 clauses: 41757 assignments: 31358  propagations: 1646569
+iteration:  103; variables: 48295 clauses: 42225 assignments: 31646  propagations: 1678267
+iteration:  104; variables: 48763 clauses: 42693 assignments: 31934  propagations: 1703033
+iteration:  105; variables: 49231 clauses: 43161 assignments: 32222  propagations: 1735282
+cur_t:   26.0548; error:   0.000000; low_hd_count: 0; iteration:  106; variables: 49699 clauses: 43619 assignments: 32512  propagations: 1789185
+iteration:  107; variables: 50167 clauses: 44055 assignments: 32812  propagations: 1824848
+iteration:  108; variables: 50635 clauses: 44491 assignments: 33112  propagations: 1845147
+iteration:  109; variables: 51103 clauses: 44925 assignments: 33414  propagations: 1881329
+iteration:  110; variables: 51571 clauses: 45359 assignments: 33716  propagations: 1902229
+cur_t:   26.1419; error:   0.000000; low_hd_count: 1; iteration:  111; variables: 52039 clauses: 45767 assignments: 34024  propagations: 1972271
+iteration:  112; variables: 52507 clauses: 46175 assignments: 34332  propagations: 1990594
+iteration:  113; variables: 52975 clauses: 46585 assignments: 34638  propagations: 2009075
+iteration:  114; variables: 53443 clauses: 46973 assignments: 34950  propagations: 2032340
+iteration:  115; variables: 53911 clauses: 47361 assignments: 35262  propagations: 2051474
+cur_t:   26.2157; error:   0.000000; low_hd_count: 2; iteration:  116; variables: 54379 clauses: 47749 assignments: 35574  propagations: 2089240
+iteration:  117; variables: 54847 clauses: 48139 assignments: 35886  propagations: 2108357
+iteration:  118; variables: 55315 clauses: 48529 assignments: 36198  propagations: 2128049
+iteration:  119; variables: 55783 clauses: 48917 assignments: 36510  propagations: 2147478
+iteration:  120; variables: 56251 clauses: 49303 assignments: 36824  propagations: 2176315
+[llm] iteration 120 accepted=1 rejected=4
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:    28.266; error:   0.000000; low_hd_count: 3; iteration:  121; variables: 56719 clauses: 49685 assignments: 37142  propagations: 2216829
+iteration:  122; variables: 57187 clauses: 50061 assignments: 37460  propagations: 2236724
+iteration:  123; variables: 57655 clauses: 50437 assignments: 37778  propagations: 2256769
+iteration:  124; variables: 58123 clauses: 50821 assignments: 38096  propagations: 2277021
+iteration:  125; variables: 58591 clauses: 51205 assignments: 38414  propagations: 2300267
+cur_t:   28.3493; error:   0.000000; low_hd_count: 4; iteration:  126; variables: 59059 clauses: 51577 assignments: 38738  propagations: 2357787
+iteration:  127; variables: 59527 clauses: 51949 assignments: 39062  propagations: 2378432
+iteration:  128; variables: 59995 clauses: 52321 assignments: 39384  propagations: 2413250
+iteration:  129; variables: 60463 clauses: 52731 assignments: 39690  propagations: 2434743
+iteration:  130; variables: 60931 clauses: 53141 assignments: 39996  propagations: 2455822
+cur_t:   28.4345; error:   0.000000; low_hd_count: 5; iteration:  131; variables: 61399 clauses: 53521 assignments: 40312  propagations: 2533829
+iteration:  132; variables: 61867 clauses: 53901 assignments: 40628  propagations: 2555232
+iteration:  133; variables: 62335 clauses: 54281 assignments: 40944  propagations: 2592690
+iteration:  134; variables: 62803 clauses: 54661 assignments: 41260  propagations: 2617764
+iteration:  135; variables: 63271 clauses: 55039 assignments: 41576  propagations: 2639623
+cur_t:   28.5304; error:   0.000000; low_hd_count: 6; iteration:  136; variables: 63739 clauses: 55419 assignments: 41892  propagations: 2694455
+iteration:  137; variables: 64207 clauses: 55799 assignments: 42208  propagations: 2716618
+iteration:  138; variables: 64675 clauses: 56201 assignments: 42514  propagations: 2742244
+iteration:  139; variables: 65143 clauses: 56603 assignments: 42820  propagations: 2768217
+iteration:  140; variables: 65611 clauses: 57003 assignments: 43126  propagations: 2790846
+[llm] iteration 140 accepted=1 rejected=4
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   30.5922; error:   0.000000; low_hd_count: 7; iteration:  141; variables: 66079 clauses: 57407 assignments: 43432  propagations: 2846225
+iteration:  142; variables: 66547 clauses: 57807 assignments: 43738  propagations: 2869178
+iteration:  143; variables: 67015 clauses: 58207 assignments: 44044  propagations: 2892295
+iteration:  144; variables: 67483 clauses: 58607 assignments: 44350  propagations: 2935293
+iteration:  145; variables: 67951 clauses: 59007 assignments: 44656  propagations: 2962096
+cur_t:   30.6784; error:   0.000000; low_hd_count: 8; iteration:  146; variables: 68419 clauses: 59409 assignments: 44962  propagations: 3022287
+iteration:  147; variables: 68887 clauses: 59811 assignments: 45268  propagations: 3046050
+iteration:  148; variables: 69355 clauses: 60211 assignments: 45574  propagations: 3069975
+iteration:  149; variables: 69823 clauses: 60585 assignments: 45890  propagations: 3094072
+iteration:  150; variables: 70291 clauses: 60961 assignments: 46206  propagations: 3121514
+cur_t:   30.7754; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=2.85714e-06
+[post_verify] round 1 err=1.14286e-05
+[post_verify] round 2 err=0
+[post_verify] avg_err=4.7619e-06 max_err=1.14286e-05
+[post_verify] REJECT approx-key, continue attack
+iteration:  151; variables: 70759 clauses: 61337 assignments: 46522  propagations: 3174391
+iteration:  152; variables: 71227 clauses: 61713 assignments: 46838  propagations: 3198944
+iteration:  153; variables: 71695 clauses: 62087 assignments: 47154  propagations: 3226734
+iteration:  154; variables: 72163 clauses: 62461 assignments: 47470  propagations: 3251591
+iteration:  155; variables: 72631 clauses: 62835 assignments: 47786  propagations: 3276600
+cur_t:   40.3721; error:   0.000000; low_hd_count: 0; iteration:  156; variables: 73099 clauses: 63209 assignments: 48106  propagations: 3387825
+iteration:  157; variables: 73567 clauses: 63583 assignments: 48426  propagations: 3413138
+iteration:  158; variables: 74035 clauses: 63957 assignments: 48746  propagations: 3438599
+iteration:  159; variables: 74503 clauses: 64331 assignments: 49066  propagations: 3464208
+iteration:  160; variables: 74971 clauses: 64705 assignments: 49386  propagations: 3489965
+[llm] iteration 160 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   42.4577; error:   0.000000; low_hd_count: 1; iteration:  161; variables: 75439 clauses: 65079 assignments: 49706  propagations: 3560247
+iteration:  162; variables: 75907 clauses: 65451 assignments: 50028  propagations: 3601022
+iteration:  163; variables: 76375 clauses: 65821 assignments: 50350  propagations: 3630918
+iteration:  164; variables: 76843 clauses: 66191 assignments: 50672  propagations: 3658265
+iteration:  165; variables: 77311 clauses: 66573 assignments: 50990  propagations: 3693619
+cur_t:   42.5496; error:   0.000000; low_hd_count: 2; iteration:  166; variables: 77779 clauses: 66955 assignments: 51308  propagations: 3751127
+iteration:  167; variables: 78247 clauses: 67339 assignments: 51626  propagations: 3777916
+iteration:  168; variables: 78715 clauses: 67723 assignments: 51944  propagations: 3804855
+iteration:  169; variables: 79183 clauses: 68101 assignments: 52262  propagations: 3832270
+iteration:  170; variables: 79651 clauses: 68471 assignments: 52584  propagations: 3934946
+cur_t:   42.6462; error:   0.000000; low_hd_count: 3; iteration:  171; variables: 80119 clauses: 68843 assignments: 52906  propagations: 4039299
+iteration:  172; variables: 80587 clauses: 69213 assignments: 53228  propagations: 4066834
+iteration:  173; variables: 81055 clauses: 69583 assignments: 53550  propagations: 4098428
+iteration:  174; variables: 81523 clauses: 69965 assignments: 53868  propagations: 4127978
+iteration:  175; variables: 81991 clauses: 70347 assignments: 54186  propagations: 4159903
+cur_t:   42.7614; error:   0.000000; low_hd_count: 4; iteration:  176; variables: 82459 clauses: 70727 assignments: 54506  propagations: 4401059
+iteration:  177; variables: 82927 clauses: 71107 assignments: 54826  propagations: 4429332
+iteration:  178; variables: 83395 clauses: 71487 assignments: 55146  propagations: 4467809
+iteration:  179; variables: 83863 clauses: 71867 assignments: 55466  propagations: 4496378
+iteration:  180; variables: 84331 clauses: 72245 assignments: 55786  propagations: 4534043
+[llm] iteration 180 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   44.8465; error:   0.000000; low_hd_count: 5; iteration:  181; variables: 84799 clauses: 72623 assignments: 56106  propagations: 4597829
+iteration:  182; variables: 85267 clauses: 73003 assignments: 56426  propagations: 4626842
+iteration:  183; variables: 85735 clauses: 73383 assignments: 56746  propagations: 4783014
+iteration:  184; variables: 86203 clauses: 73763 assignments: 57066  propagations: 4815991
+iteration:  185; variables: 86671 clauses: 74143 assignments: 57386  propagations: 4879910
+cur_t:   44.9642; error:   0.000000; low_hd_count: 6; iteration:  186; variables: 87139 clauses: 74521 assignments: 57706  propagations: 4947811
+iteration:  187; variables: 87607 clauses: 74899 assignments: 58026  propagations: 4977564
+iteration:  188; variables: 88075 clauses: 75277 assignments: 58346  propagations: 5025057
+iteration:  189; variables: 88543 clauses: 75655 assignments: 58666  propagations: 5059289
+iteration:  190; variables: 89011 clauses: 76035 assignments: 58986  propagations: 5089486
+cur_t:    45.055; error:   0.000000; low_hd_count: 7; iteration:  191; variables: 89479 clauses: 76415 assignments: 59306  propagations: 5154460
+iteration:  192; variables: 89947 clauses: 76793 assignments: 59626  propagations: 5184953
+iteration:  193; variables: 90415 clauses: 77171 assignments: 59946  propagations: 5215594
+iteration:  194; variables: 90883 clauses: 77549 assignments: 60266  propagations: 5246383
+iteration:  195; variables: 91351 clauses: 77919 assignments: 60588  propagations: 5307329
+cur_t:   45.1559; error:   0.000000; low_hd_count: 8; iteration:  196; variables: 91819 clauses: 78291 assignments: 60910  propagations: 5382962
+iteration:  197; variables: 92287 clauses: 78661 assignments: 61232  propagations: 5461644
+iteration:  198; variables: 92755 clauses: 79033 assignments: 61552  propagations: 5522607
+iteration:  199; variables: 93223 clauses: 79405 assignments: 61872  propagations: 5566440
+iteration:  200; variables: 93691 clauses: 79777 assignments: 62192  propagations: 5607344
+[llm] iteration 200 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   47.2009; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=2.85714e-06
+[post_verify] round 1 err=0
+[post_verify] round 2 err=0
+[post_verify] avg_err=9.52381e-07 max_err=2.85714e-06
+[post_verify] REJECT approx-key, continue attack
+iteration:  201; variables: 94159 clauses: 80151 assignments: 62512  propagations: 5670810
+iteration:  202; variables: 94627 clauses: 80527 assignments: 62832  propagations: 5702777
+iteration:  203; variables: 95095 clauses: 80897 assignments: 63154  propagations: 5770806
+iteration:  204; variables: 95563 clauses: 81267 assignments: 63476  propagations: 5807699
+iteration:  205; variables: 96031 clauses: 81637 assignments: 63798  propagations: 5844669
+cur_t:   56.4339; error:   0.000000; low_hd_count: 0; iteration:  206; variables: 96499 clauses: 82011 assignments: 64118  propagations: 5932921
+iteration:  207; variables: 96967 clauses: 82385 assignments: 64438  propagations: 5965622
+iteration:  208; variables: 97435 clauses: 82759 assignments: 64758  propagations: 5998471
+iteration:  209; variables: 97903 clauses: 83137 assignments: 65076  propagations: 6031877
+iteration:  210; variables: 98371 clauses: 83523 assignments: 65390  propagations: 6084842
+cur_t:   56.5615; error:   0.000000; low_hd_count: 1; iteration:  211; variables: 98839 clauses: 83909 assignments: 65704  propagations: 6156091
+iteration:  212; variables: 99307 clauses: 84285 assignments: 66024  propagations: 6189546
+iteration:  213; variables: 99775 clauses: 84661 assignments: 66344  propagations: 6223149
+iteration:  214; variables: 100243 clauses: 85037 assignments: 66664  propagations: 6268084
+iteration:  215; variables: 100711 clauses: 85417 assignments: 66982  propagations: 6301982
+cur_t:   56.6701; error:   0.000000; low_hd_count: 2; iteration:  216; variables: 101179 clauses: 85801 assignments: 67298  propagations: 6369908
+iteration:  217; variables: 101647 clauses: 86185 assignments: 67614  propagations: 6404105
+iteration:  218; variables: 102115 clauses: 86569 assignments: 67930  propagations: 6443042
+iteration:  219; variables: 102583 clauses: 86955 assignments: 68246  propagations: 6481943
+iteration:  220; variables: 103051 clauses: 87343 assignments: 68562  propagations: 6516596
+[llm] iteration 220 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   58.9301; error:   0.000000; low_hd_count: 3; iteration:  221; variables: 103519 clauses: 87731 assignments: 68878  propagations: 6586042
+iteration:  222; variables: 103987 clauses: 88117 assignments: 69194  propagations: 6620999
+iteration:  223; variables: 104455 clauses: 88503 assignments: 69510  propagations: 6656108
+iteration:  224; variables: 104923 clauses: 88889 assignments: 69826  propagations: 6691369
+iteration:  225; variables: 105391 clauses: 89273 assignments: 70142  propagations: 6728063
+cur_t:   59.0416; error:   0.000000; low_hd_count: 4; iteration:  226; variables: 105859 clauses: 89677 assignments: 70450  propagations: 6804169
+iteration:  227; variables: 106327 clauses: 90081 assignments: 70758  propagations: 6839886
+iteration:  228; variables: 106795 clauses: 90485 assignments: 71066  propagations: 6875763
+iteration:  229; variables: 107263 clauses: 90859 assignments: 71384  propagations: 6918649
+iteration:  230; variables: 107731 clauses: 91233 assignments: 71702  propagations: 6954846
+cur_t:   59.1451; error:   0.000000; low_hd_count: 5; iteration:  231; variables: 108199 clauses: 91607 assignments: 72020  propagations: 7057427
+iteration:  232; variables: 108667 clauses: 91977 assignments: 72342  propagations: 7093928
+iteration:  233; variables: 109135 clauses: 92351 assignments: 72662  propagations: 7133072
+iteration:  234; variables: 109603 clauses: 92727 assignments: 72982  propagations: 7169865
+iteration:  235; variables: 110071 clauses: 93103 assignments: 73302  propagations: 7206806
+cur_t:   59.2597; error:   0.000000; low_hd_count: 6; iteration:  236; variables: 110539 clauses: 93477 assignments: 73622  propagations: 7292320
+iteration:  237; variables: 111007 clauses: 93853 assignments: 73942  propagations: 7329557
+iteration:  238; variables: 111475 clauses: 94245 assignments: 74252  propagations: 7368864
+iteration:  239; variables: 111943 clauses: 94635 assignments: 74562  propagations: 7406397
+iteration:  240; variables: 112411 clauses: 95041 assignments: 74866  propagations: 7470149
+[llm] iteration 240 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   61.4346; error:   0.000000; low_hd_count: 7; iteration:  241; variables: 112879 clauses: 95445 assignments: 75172  propagations: 7583612
+iteration:  242; variables: 113347 clauses: 95851 assignments: 75478  propagations: 7621625
+iteration:  243; variables: 113815 clauses: 96253 assignments: 75786  propagations: 7663555
+iteration:  244; variables: 114283 clauses: 96625 assignments: 76108  propagations: 7711618
+iteration:  245; variables: 114751 clauses: 96997 assignments: 76430  propagations: 7752132
+cur_t:   61.5469; error:   0.000000; low_hd_count: 8; iteration:  246; variables: 115219 clauses: 97373 assignments: 76750  propagations: 7835023
+iteration:  247; variables: 115687 clauses: 97749 assignments: 77070  propagations: 7873812
+iteration:  248; variables: 116155 clauses: 98129 assignments: 77388  propagations: 7920434
+iteration:  249; variables: 116623 clauses: 98531 assignments: 77696  propagations: 7975954
+iteration:  250; variables: 117091 clauses: 98933 assignments: 78004  propagations: 8020928
+cur_t:   61.6616; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=0
+[post_verify] round 1 err=0
+[post_verify] round 2 err=1.14286e-05
+[post_verify] avg_err=3.80952e-06 max_err=1.14286e-05
+[post_verify] REJECT approx-key, continue attack
+iteration:  251; variables: 117559 clauses: 99335 assignments: 78312  propagations: 8100780
+iteration:  252; variables: 118027 clauses: 99719 assignments: 78628  propagations: 8140343
+iteration:  253; variables: 118495 clauses: 100103 assignments: 78944  propagations: 8198056
+iteration:  254; variables: 118963 clauses: 100495 assignments: 79256  propagations: 8237919
+iteration:  255; variables: 119431 clauses: 100877 assignments: 79572  propagations: 8323188
+cur_t:   70.6132; error:   0.000000; low_hd_count: 0; iteration:  256; variables: 119899 clauses: 101257 assignments: 79888  propagations: 8410110
+iteration:  257; variables: 120367 clauses: 101637 assignments: 80204  propagations: 8450437
+iteration:  258; variables: 120835 clauses: 102017 assignments: 80520  propagations: 8490916
+iteration:  259; variables: 121303 clauses: 102399 assignments: 80836  propagations: 8546422
+iteration:  260; variables: 121771 clauses: 102793 assignments: 81148  propagations: 8588720
+[llm] iteration 260 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   72.7395; error:   0.000000; low_hd_count: 1; iteration:  261; variables: 122239 clauses: 103191 assignments: 81458  propagations: 8677995
+iteration:  262; variables: 122707 clauses: 103589 assignments: 81768  propagations: 8719086
+iteration:  263; variables: 123175 clauses: 103987 assignments: 82078  propagations: 8772906
+iteration:  264; variables: 123643 clauses: 104367 assignments: 82398  propagations: 8844383
+iteration:  265; variables: 124111 clauses: 104747 assignments: 82718  propagations: 8891953
+cur_t:   72.8569; error:   0.000000; low_hd_count: 2; iteration:  266; variables: 124579 clauses: 105125 assignments: 83038  propagations: 8981348
+iteration:  267; variables: 125047 clauses: 105503 assignments: 83358  propagations: 9023209
+iteration:  268; variables: 125515 clauses: 105879 assignments: 83678  propagations: 9065224
+iteration:  269; variables: 125983 clauses: 106255 assignments: 83998  propagations: 9107381
+iteration:  270; variables: 126451 clauses: 106635 assignments: 84318  propagations: 9202719
+cur_t:   72.9776; error:   0.000000; low_hd_count: 3; iteration:  271; variables: 126919 clauses: 107019 assignments: 84634  propagations: 9288171
+iteration:  272; variables: 127387 clauses: 107417 assignments: 84942  propagations: 9372710
+iteration:  273; variables: 127855 clauses: 107819 assignments: 85248  propagations: 9428487
+iteration:  274; variables: 128323 clauses: 108217 assignments: 85556  propagations: 9495978
+iteration:  275; variables: 128791 clauses: 108613 assignments: 85864  propagations: 9546296
+cur_t:   73.1147; error:   0.000000; low_hd_count: 4; iteration:  276; variables: 129259 clauses: 108993 assignments: 86182  propagations: 9646466
+iteration:  277; variables: 129727 clauses: 109373 assignments: 86500  propagations: 9689861
+iteration:  278; variables: 130195 clauses: 109753 assignments: 86818  propagations: 9733406
+iteration:  279; variables: 130663 clauses: 110133 assignments: 87136  propagations: 9777101
+iteration:  280; variables: 131131 clauses: 110509 assignments: 87456  propagations: 9851851
+[llm] iteration 280 accepted=0 rejected=5
+[proposal] wrote 5 constraint(s) to ./llm_constraints.txt
+cur_t:   75.4626; error:   0.000000; low_hd_count: 5; iteration:  281; variables: 131599 clauses: 110887 assignments: 87776  propagations: 9946879
+iteration:  282; variables: 132067 clauses: 111265 assignments: 88096  propagations: 9991022
+iteration:  283; variables: 132535 clauses: 111643 assignments: 88416  propagations: 10035313
+iteration:  284; variables: 133003 clauses: 112021 assignments: 88736  propagations: 10093504
+iteration:  285; variables: 133471 clauses: 112399 assignments: 89056  propagations: 10138091
+cur_t:   75.6003; error:   0.000000; low_hd_count: 6; iteration:  286; variables: 133939 clauses: 112789 assignments: 89370  propagations: 10265956
+iteration:  287; variables: 134407 clauses: 113229 assignments: 89668  propagations: 10354350
+iteration:  288; variables: 134875 clauses: 113671 assignments: 89966  propagations: 10402141
+iteration:  289; variables: 135343 clauses: 114093 assignments: 90270  propagations: 10481458
+iteration:  290; variables: 135811 clauses: 114517 assignments: 90574  propagations: 10547411
+cur_t:   75.7509; error:   0.000000; low_hd_count: 7; iteration:  291; variables: 136279 clauses: 114941 assignments: 90878  propagations: 10658675
+iteration:  292; variables: 136747 clauses: 115365 assignments: 91182  propagations: 10704380
+iteration:  293; variables: 137215 clauses: 115787 assignments: 91486  propagations: 10750249
+iteration:  294; variables: 137683 clauses: 116209 assignments: 91790  propagations: 10796282
+iteration:  295; variables: 138151 clauses: 116633 assignments: 92094  propagations: 10842479
+cur_t:   75.9024; error:   0.000000; low_hd_count: 8; iteration:  296; variables: 138619 clauses: 117055 assignments: 92398  propagations: 10950331
+iteration:  297; variables: 139087 clauses: 117481 assignments: 92702  propagations: 11002377
+iteration:  298; variables: 139555 clauses: 117907 assignments: 93006  propagations: 11055633
+iteration:  299; variables: 140023 clauses: 118333 assignments: 93310  propagations: 11102491
+iteration:  300; variables: 140491 clauses: 118761 assignments: 93612  propagations: 11155530
+[llm] iteration 300 accepted=0 rejected=5
+cur_t:   78.3135; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=0
+[post_verify] round 1 err=0
+[post_verify] round 2 err=0
+[post_verify] avg_err=0 max_err=0
+[post_verify] ACCEPT approx-key
+
+approx-converged!
+queries=30300  iteration=300  approx-key=11011100001001011101111000100101
+Finished! 
+iteration=300
+approx-key=11011100001001011101111000100101
+running exact equivalence check on approx-key
+checking exact equivalence for candidate key 11011100001001011101111000100101
+
+not exact-equivalent key
+G223gat:0;  G329gat:0;  G370gat:0;  G421gat:0;  G430gat:0;  G431gat:0;  G432gat:0;  
+sampled-key-err(5000): 0
+
+time: 87.6478

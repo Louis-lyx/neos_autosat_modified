@@ -1,0 +1,77 @@
+called combinatonal attack... with arg app
+./bench/comb/c2670.bench ./bench/testing/generated/c2670_ant48.bench 5000 500 5 0 10
+
+appsat params: 
+num dip queries before error calc: 5
+num random queries during error calc:500
+error threshold: 0
+minimum settlement steps: 10
+iteration:    1; variables: 3187 clauses: 8209 assignments: 1  propagations: 1
+iteration:    2; variables: 6091 clauses: 9216 assignments: 2520  propagations: 124474
+iteration:    3; variables: 8995 clauses: 10224 assignments: 5018  propagations: 130676
+iteration:    4; variables: 11899 clauses: 11232 assignments: 7516  propagations: 137151
+iteration:    5; variables: 14803 clauses: 12240 assignments: 10014  propagations: 147699
+cur_t:  0.354897; error:   0.000000; low_hd_count: 0; iteration:    6; variables: 17707 clauses: 13248 assignments: 12512  propagations: 160181
+iteration:    7; variables: 20611 clauses: 14256 assignments: 15010  propagations: 167874
+iteration:    8; variables: 23515 clauses: 15264 assignments: 17508  propagations: 175973
+iteration:    9; variables: 26419 clauses: 16272 assignments: 20006  propagations: 184478
+iteration:   10; variables: 29323 clauses: 17280 assignments: 22504  propagations: 199701
+cur_t:  0.672161; error:   0.000000; low_hd_count: 1; iteration:   11; variables: 32227 clauses: 18288 assignments: 25002  propagations: 216243
+iteration:   12; variables: 35131 clauses: 19296 assignments: 27500  propagations: 225966
+iteration:   13; variables: 38035 clauses: 20304 assignments: 29998  propagations: 236095
+iteration:   14; variables: 40939 clauses: 21312 assignments: 32496  propagations: 254519
+iteration:   15; variables: 43843 clauses: 22320 assignments: 34994  propagations: 265460
+cur_t:  0.972707; error:   0.000000; low_hd_count: 2; iteration:   16; variables: 46747 clauses: 23328 assignments: 37492  propagations: 286062
+iteration:   17; variables: 49651 clauses: 24336 assignments: 39990  propagations: 297815
+iteration:   18; variables: 52555 clauses: 25344 assignments: 42488  propagations: 319440
+iteration:   19; variables: 55459 clauses: 26352 assignments: 44986  propagations: 332005
+iteration:   20; variables: 58363 clauses: 27360 assignments: 47484  propagations: 350972
+cur_t:   1.34026; error:   0.000000; low_hd_count: 3; iteration:   21; variables: 61267 clauses: 28368 assignments: 49982  propagations: 399642
+iteration:   22; variables: 64171 clauses: 29376 assignments: 52483  propagations: 480785
+iteration:   23; variables: 67075 clauses: 30384 assignments: 54981  propagations: 506807
+iteration:   24; variables: 69979 clauses: 31396 assignments: 57490  propagations: 656807
+iteration:   25; variables: 72883 clauses: 32408 assignments: 59986  propagations: 684104
+cur_t:     1.753; error:   0.000000; low_hd_count: 4; iteration:   26; variables: 75787 clauses: 33428 assignments: 62480  propagations: 776430
+iteration:   27; variables: 78691 clauses: 34448 assignments: 64974  propagations: 792231
+iteration:   28; variables: 81595 clauses: 35468 assignments: 67468  propagations: 869096
+iteration:   29; variables: 84499 clauses: 36488 assignments: 69962  propagations: 893991
+iteration:   30; variables: 87403 clauses: 37524 assignments: 72448  propagations: 982718
+cur_t:   2.11162; error:   0.000000; low_hd_count: 5; iteration:   31; variables: 90307 clauses: 38560 assignments: 74934  propagations: 1078985
+iteration:   32; variables: 93211 clauses: 39572 assignments: 77430  propagations: 1136761
+iteration:   33; variables: 96115 clauses: 40584 assignments: 79926  propagations: 1172260
+iteration:   34; variables: 99019 clauses: 41596 assignments: 82425  propagations: 1267662
+iteration:   35; variables: 101923 clauses: 42608 assignments: 84921  propagations: 1301358
+cur_t:   2.50384; error:   0.000000; low_hd_count: 6; iteration:   36; variables: 104827 clauses: 43616 assignments: 87419  propagations: 1388158
+iteration:   37; variables: 107731 clauses: 44624 assignments: 89917  propagations: 1408064
+iteration:   38; variables: 110635 clauses: 45632 assignments: 92415  propagations: 1445555
+iteration:   39; variables: 113539 clauses: 46640 assignments: 94913  propagations: 1539442
+iteration:   40; variables: 116443 clauses: 47648 assignments: 97411  propagations: 1570382
+cur_t:    2.8686; error:   0.000000; low_hd_count: 7; iteration:   41; variables: 119347 clauses: 48656 assignments: 99909  propagations: 1715677
+iteration:   42; variables: 122251 clauses: 49664 assignments: 102407  propagations: 1737613
+iteration:   43; variables: 125155 clauses: 50672 assignments: 104905  propagations: 1781440
+iteration:   44; variables: 128059 clauses: 51680 assignments: 107403  propagations: 1811078
+iteration:   45; variables: 130963 clauses: 52688 assignments: 109901  propagations: 1844618
+cur_t:   3.20725; error:   0.000000; low_hd_count: 8; iteration:   46; variables: 133867 clauses: 53696 assignments: 112399  propagations: 1910992
+iteration:   47; variables: 136771 clauses: 54704 assignments: 114897  propagations: 1934958
+iteration:   48; variables: 139675 clauses: 55712 assignments: 117395  propagations: 1967505
+iteration:   49; variables: 142579 clauses: 56720 assignments: 119893  propagations: 1997427
+iteration:   50; variables: 145483 clauses: 57728 assignments: 122391  propagations: 2029347
+cur_t:    3.5709; error:   0.000000; low_hd_count: 9; [post_verify] round 0 err=0
+[post_verify] round 1 err=0
+[post_verify] round 2 err=0
+[post_verify] avg_err=0 max_err=0
+[post_verify] ACCEPT approx-key
+
+approx-converged!
+queries=5050  iteration=50  approx-key=011100000010010010110100001111100110110000110000011100000010010010110100001111100110110000100000
+Finished! 
+iteration=50
+approx-key=011100000010010010110100001111100110110000110000011100000010010010110100001111100110110000100000
+running exact equivalence check on approx-key
+checking exact equivalence for candidate key 011100000010010010110100001111100110110000110000011100000010010010110100001111100110110000100000
+
+not exact-equivalent key
+G350:0;  G335:0;  G409:0;  G369:0;  G367:0;  G411:0;  G337:0;  G384:0;  G218:0;  G219:0;  G220:0;  G221:0;  G235:0;  G236:0;  G237:0;  G238:0;  G158:0;  G259:0;  G391:0;  G173:0;  G223:0;  G234:0;  G217:0;  G325:0;  G261:0;  G319:0;  G160:0;  G162:0;  G164:0;  G166:0;  G168:0;  G171:0;  G153:0;  G176:0;  G188:0;  G299:0;  G301:0;  G286:0;  G303:0;  G288:0;  G305:0;  G290:0;  G284:0;  G321:0;  G297:0;  G280:0;  G148:0;  G282:0;  G323:0;  G156:0;  G401:0;  G227:0;  G229:0;  G311:0;  G150:0;  G145:0;  G395:0;  G295:0;  G331:0;  G397:0;  G329:0;  G231:0;  G308:0;  G225:0;  
+sampled-key-err(5000): 0
+
+time: 85.811

@@ -1,0 +1,16 @@
+run_baseline_appsat.log:approx-converged!
+run_baseline_appsat.log:queries=10100  iteration=100  approx-key=11111011011011001111100111101110
+run_baseline_appsat.log:iteration=100
+run_baseline_appsat.log:time: 20.1526
+run_llm_framework_only_appsat.log:approx-converged!
+run_llm_framework_only_appsat.log:queries=10100  iteration=100  approx-key=11111011011011001111100111101110
+run_llm_framework_only_appsat.log:iteration=100
+run_llm_framework_only_appsat.log:time: 25.2391
+run_rule_fallback_appsat.log:approx-converged!
+run_rule_fallback_appsat.log:queries=30300  iteration=300  approx-key=11011100001001011101111000100101
+run_rule_fallback_appsat.log:iteration=300
+run_rule_fallback_appsat.log:time: 86.8491
+run_real_llm_appsat.log:approx-converged!
+run_real_llm_appsat.log:queries=10100  iteration=100  approx-key=11111011011011001111100111101110
+run_real_llm_appsat.log:iteration=100
+run_real_llm_appsat.log:time: 78.5862

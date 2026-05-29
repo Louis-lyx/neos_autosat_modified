@@ -1,0 +1,10 @@
+{
+  "available": false,
+  "reason": "no_learned_clause_log",
+  "total_learned": 0,
+  "recent_learned": 0,
+  "avg_clause_len_recent": null,
+  "avg_lbd_recent": null,
+  "key_related_clause_summary": [],
+  "top_conflict_keys": []
+}

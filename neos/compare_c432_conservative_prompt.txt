@@ -1,0 +1,8 @@
+run_baseline_appsat.log:approx-converged!
+run_baseline_appsat.log:queries=10100  iteration=100  approx-key=11111011011011001111100111101110
+run_baseline_appsat.log:iteration=100
+run_baseline_appsat.log:time: 20.1526
+run_c432_conservative_prompt.log:approx-converged!
+run_c432_conservative_prompt.log:queries=10100  iteration=100  approx-key=11111011011011001111100111101110
+run_c432_conservative_prompt.log:iteration=100
+run_c432_conservative_prompt.log:time: 21.2118

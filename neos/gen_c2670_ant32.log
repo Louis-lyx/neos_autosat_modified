@@ -1,0 +1,71 @@
+width: 32
+num trees: 1
+picked root G690
+picked tree input set {G115, G128, G104, G125, G102, G112, G107, G114, G117, G136, G106, G118, G119, G2105, G137, G138, G103, G139, G140, G95, G130, G141, G105, G135, G100, G101, G129, G37, G111, G124, G123, G126}key: keyinput0 -> keyinput0
+key: keyinput1 -> keyinput1
+key: keyinput2 -> keyinput2
+key: keyinput3 -> keyinput3
+key: keyinput4 -> keyinput4
+key: keyinput5 -> keyinput5
+key: keyinput6 -> keyinput6
+key: keyinput7 -> keyinput7
+key: keyinput8 -> keyinput8
+key: keyinput9 -> keyinput9
+key: keyinput10 -> keyinput10
+key: keyinput11 -> keyinput11
+key: keyinput12 -> keyinput12
+key: keyinput13 -> keyinput13
+key: keyinput14 -> keyinput14
+key: keyinput15 -> keyinput15
+key: keyinput16 -> keyinput16
+key: keyinput17 -> keyinput17
+key: keyinput18 -> keyinput18
+key: keyinput19 -> keyinput19
+key: keyinput20 -> keyinput20
+key: keyinput21 -> keyinput21
+key: keyinput22 -> keyinput22
+key: keyinput23 -> keyinput23
+key: keyinput24 -> keyinput24
+key: keyinput25 -> keyinput25
+key: keyinput26 -> keyinput26
+key: keyinput27 -> keyinput27
+key: keyinput28 -> keyinput28
+key: keyinput29 -> keyinput29
+key: keyinput30 -> keyinput30
+key: keyinput31 -> keyinput31
+key: keyinput0b -> keyinput32
+key: keyinput1b -> keyinput33
+key: keyinput2b -> keyinput34
+key: keyinput3b -> keyinput35
+key: keyinput4b -> keyinput36
+key: keyinput5b -> keyinput37
+key: keyinput6b -> keyinput38
+key: keyinput7b -> keyinput39
+key: keyinput8b -> keyinput40
+key: keyinput9b -> keyinput41
+key: keyinput10b -> keyinput42
+key: keyinput11b -> keyinput43
+key: keyinput12b -> keyinput44
+key: keyinput13b -> keyinput45
+key: keyinput14b -> keyinput46
+key: keyinput15b -> keyinput47
+key: keyinput16b -> keyinput48
+key: keyinput17b -> keyinput49
+key: keyinput18b -> keyinput50
+key: keyinput19b -> keyinput51
+key: keyinput20b -> keyinput52
+key: keyinput21b -> keyinput53
+key: keyinput22b -> keyinput54
+key: keyinput23b -> keyinput55
+key: keyinput24b -> keyinput56
+key: keyinput25b -> keyinput57
+key: keyinput26b -> keyinput58
+key: keyinput27b -> keyinput59
+key: keyinput28b -> keyinput60
+key: keyinput29b -> keyinput61
+key: keyinput30b -> keyinput62
+key: keyinput31b -> keyinput63
+encryption complete for ./bench/comb/c2670.bench
+number of inserted key-bits: 64
+[1;31moverhead: 11%
+[0m
